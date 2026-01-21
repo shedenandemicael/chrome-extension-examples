@@ -1,0 +1,38 @@
+{
+  "name": "chrome-extension-examples",
+  "version": "1.0.0",
+  "description": "Two example Chrome extensions: Media Blocker and Image Downloader",
+  "type": "module",
+  "keywords": [
+    "chrome-extension",
+    "browser-extension",
+    "react",
+    "typescript",
+    "vite",
+    "example"
+  ],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "preview": "vite preview",
+    "icons": "node generate-icons.js",
+    "switch:media-blocker": "node switch-example.js media-blocker",
+    "switch:image-downloader": "node switch-example.js image-downloader",
+    "backend:start": "cd examples/image-downloader/backend && npm install && npm start",
+    "backend:install": "cd examples/image-downloader/backend && npm install"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8",
+    "vite-plugin-static-copy": "^1.0.1",
+    "sharp": "^0.33.0"
+  }
+}

@@ -1,0 +1,20 @@
+# Dependencies
+node_modules
+examples/image-downloader/backend/node_modules/
+
+# Build output
+dist
+
+# OS files
+.DS_Store
+*.log
+
+# Backend data
+examples/image-downloader/backend/images/
+examples/image-downloader/backend/images.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
